@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- Navigation Bar -->
+    <nav>
+        <h2>Ishwari.</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    
+<section id="home" class="home">
+
+    <div class="home-content">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Ishwari Arvind Fushe</h1>
+
+        <h2>Information Technology Student</h2>
+
+        <p>
+            I am passionate about technology and software development.
+            I am learning programming and building my skills
+            to become a software developer.
+        </p>
+
+        <a href="#about" class="btn">More About Me</a>
+
+    </div>
+
+    <div class="home-image">
+        <img src="{{ url_for('static', filename='profile.jpg.jpeg') }}"
+             alt="Ishwari Profile Photo"
+             class="profile-img">
+    </div>
+
+</section>
+
+</body>
+</html>
+
+
+<!-- ABOUT ME SECTION -->
+
+<section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <div class="about-box">
+
+        <h3>I'm Ishwari, an IT Student</h3>
+
+        <p>
+            I am a third-year Information Technology student
+            at GNIET Nagpur. I am passionate about technology
+            and software development.
+        </p>
+
+        <p>
+            I have basic knowledge of C programming and I am
+            currently learning Python, HTML and CSS.
+        </p>
+
+        <p>
+            I enjoy learning new things, accepting challenges
+            and improving my technical skills.
+        </p>
+
+        <h3>My Career Goal</h3>
+
+        <p>
+            My goal is to become a skilled software developer
+            and build useful applications while continuously
+            learning new technologies.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+
+<section id="education">
+
+    <div class="education-container">
+
+        <h2>My Education</h2>
+
+        <div class="education-card">
+
+            <span class="education-status">
+                Currently Studying
+            </span>
+
+            <h3>Bachelor of Technology (B.Tech)</h3>
+
+            <p><strong>Branch:</strong> Information Technology</p>
+
+            <p><strong>College:</strong> GNIET, Nagpur</p>
+
+            <p><strong>Year:</strong> Third Year</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-box">
+            <h3>C Programming</h3>
+            <p>Basic Knowledge</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Python</h3>
+            <p>Beginner</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>HTML</h3>
+            <p>Basic Knowledge</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>CSS</h3>
+            <p>Basic Knowledge</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-box">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal website created using HTML, CSS
+                and Python Flask to showcase my profile,
+                education, skills and projects.
+            </p>
+        </div>
+
+        <div class="project-box">
+            <h3>Python Mini Projects</h3>
+            <p>
+                Beginner-level Python projects created
+                while learning programming concepts.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Feel free to contact me for any opportunities or queries.</p>
+
+    <form action="/contact" method="POST">
+
+        <input type="text" name="name"
+        placeholder="Your Name" required>
+
+        <input type="email" name="email"
+        placeholder="Your Email" required>
+
+        <textarea name="message"
+        placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+<div class="social-buttons">
+
+    <a href="{{ url_for('static', filename='resume.pdf') }}"
+       download class="btn">
+        <i class="fa-solid fa-download"></i>
+        Download Resume
+    </a>
+
+    <a href="https://www.linkedin.com/in/ishwari-fushe-514887380?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+       target="_blank" class="btn">
+        <i class="fa-brands fa-linkedin"></i>
+        Visit My LinkedIn
+    </a>
+
+</div>
+</section>
+
+</body>
+</html>
